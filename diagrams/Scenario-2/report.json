@@ -1,0 +1,109 @@
+{
+ "repo": null,
+ "network": null,
+ "generated": "2026-12-04T02:18:12+00:00",
+ "devices": 9,
+ "links": 13,
+ "links_by_kind": {
+  "spreadsheet": 13
+ },
+ "spreadsheet_rows": 13,
+ "spreadsheets": [
+  {
+   "file": "/tmp/claude-0/s/732722816179/scratchpad/links/Scenario-2.1.csv",
+   "header": true,
+   "columns": {
+    "a": "device_a",
+    "a_intf": "port_a",
+    "b": "device_b",
+    "b_intf": "port_b",
+    "description": "description"
+   },
+   "ignored": []
+  }
+ ],
+ "pages": [
+  "Scenario-2 (2.1/2.2/2.3): Physical (L1)",
+  "Scenario-2 (2.1/2.2/2.3): Subnets (L3)"
+ ],
+ "subnet_links": [],
+ "port_channels": [],
+ "roles": {
+  "Core-1A": {
+   "role": "core",
+   "source": "guessed from the name (word \"core\")"
+  },
+  "Core-1B": {
+   "role": "core",
+   "source": "guessed from the name (word \"core\")"
+  },
+  "Host-A": {
+   "role": null,
+   "source": null
+  },
+  "Host-B": {
+   "role": null,
+   "source": null
+  },
+  "MGMT-SRV": {
+   "role": null,
+   "source": null
+  },
+  "UserAcc-1A": {
+   "role": null,
+   "source": null
+  },
+  "UserAcc-1B": {
+   "role": null,
+   "source": null
+  },
+  "UserAcc-2A": {
+   "role": null,
+   "source": null
+  },
+  "UserAcc-2B": {
+   "role": null,
+   "source": null
+  }
+ },
+ "roles_to_confirm": [],
+ "roles_missing": [
+  "Host-A",
+  "Host-B",
+  "MGMT-SRV",
+  "UserAcc-1A",
+  "UserAcc-1B",
+  "UserAcc-2A",
+  "UserAcc-2B"
+ ],
+ "unlinked_devices": [],
+ "unknown_neighbors": [],
+ "spanning_tree": {
+  "mode": {},
+  "roots": {},
+  "blocked_ports": [],
+  "not_read": []
+ },
+ "routing": {
+  "adjacencies": [],
+  "not_up": [],
+  "unplaced": [],
+  "static_routes": "not drawn; each device's hover on the pages gives its count"
+ },
+ "coverage_gaps": [],
+ "files": {
+  "drawio": "diagrams/Scenario-2/network-diagram.drawio",
+  "report": "diagrams/Scenario-2/report.md",
+  "json": "diagrams/Scenario-2/report.json",
+  "links_csv": "diagrams/Scenario-2/links.csv",
+  "preview": "diagrams/Scenario-2/network-diagram-preview.svg"
+ },
+ "exports": {
+  "done": false,
+  "why": "draw.io Desktop isn't installed, so no PDF or SVG copy was made. The .drawio file opens in app.diagrams.net with nothing installed."
+ },
+ "opened": {
+  "how": null,
+  "why": "not asked (no --open)"
+ }
+}

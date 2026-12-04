@@ -1,0 +1,14 @@
+device_a,port_a,port_b,device_b,found_by,description
+Core-1A,Gi0/1,Gi0/1,Core-1B,spreadsheet,from Scenario-2.1.virl
+Core-1A,Gi0/2,Gi0/2,Core-1B,spreadsheet,from Scenario-2.1.virl
+Core-1A,Gi0/3,Gi0/3,UserAcc-1A,spreadsheet,from Scenario-2.1.virl
+Core-1A,Gi1/0,Gi0/3,UserAcc-2B,spreadsheet,from Scenario-2.1.virl
+Core-1A,Gi1/1,eth1,MGMT-SRV,spreadsheet,from Scenario-2.1.virl
+Core-1B,Gi0/3,Gi0/3,UserAcc-2A,spreadsheet,from Scenario-2.1.virl
+Core-1B,Gi1/0,Gi0/3,UserAcc-1B,spreadsheet,from Scenario-2.1.virl
+Host-A,eth1,Gi1/0,UserAcc-1B,spreadsheet,from Scenario-2.1.virl
+Host-B,eth1,Gi1/0,UserAcc-2A,spreadsheet,from Scenario-2.1.virl
+UserAcc-1A,Gi0/1,Gi0/1,UserAcc-1B,spreadsheet,from Scenario-2.1.virl
+UserAcc-1A,Gi0/2,Gi0/2,UserAcc-1B,spreadsheet,from Scenario-2.1.virl
+UserAcc-2A,Gi0/1,Gi0/1,UserAcc-2B,spreadsheet,from Scenario-2.1.virl
+UserAcc-2A,Gi0/2,Gi0/2,UserAcc-2B,spreadsheet,from Scenario-2.1.virl

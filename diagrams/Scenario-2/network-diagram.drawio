@@ -1,0 +1,311 @@
+<mxfile host="netops-skills network-diagram" type="device">
+  <diagram id="l1" name="Scenario-2 (2.1/2.2/2.3): Physical (L1)">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" page="1" pageWidth="1654" pageHeight="1169">
+      <root>
+        <mxCell id="l1-0" />
+        <mxCell id="l1-1" parent="l1-0" />
+        <mxCell id="l1-v1" value="not in inventory" style="rounded=1;dashed=1;fillColor=none;strokeColor=#999999;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;html=1;" vertex="1" parent="l1-1">
+          <mxGeometry x="30" y="540" width="970" height="500" as="geometry" />
+        </mxCell>
+        <object id="l1-e11" label="" tooltip="Core-1A GigabitEthernet0/1  &lt;-&gt;  Core-1B GigabitEthernet0/1&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v2" target="l1-v3">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e14" label="" tooltip="Core-1A GigabitEthernet0/2  &lt;-&gt;  Core-1B GigabitEthernet0/2&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v2" target="l1-v3">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e17" label="" tooltip="Core-1A GigabitEthernet0/3  &lt;-&gt;  UserAcc-1A GigabitEthernet0/3&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v2" target="l1-v7">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e20" label="" tooltip="Core-1A GigabitEthernet1/0  &lt;-&gt;  UserAcc-2B GigabitEthernet0/3&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v2" target="l1-v10">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e23" label="" tooltip="Core-1A GigabitEthernet1/1  &lt;-&gt;  MGMT-SRV eth1&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v2" target="l1-v6">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e26" label="" tooltip="Core-1B GigabitEthernet0/3  &lt;-&gt;  UserAcc-2A GigabitEthernet0/3&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v3" target="l1-v9">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e29" label="" tooltip="Core-1B GigabitEthernet1/0  &lt;-&gt;  UserAcc-1B GigabitEthernet0/3&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v3" target="l1-v8">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e32" label="" tooltip="Host-A eth1  &lt;-&gt;  UserAcc-1B GigabitEthernet1/0&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v4" target="l1-v8">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e35" label="" tooltip="Host-B eth1  &lt;-&gt;  UserAcc-2A GigabitEthernet1/0&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v5" target="l1-v9">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e38" label="" tooltip="UserAcc-1A GigabitEthernet0/1  &lt;-&gt;  UserAcc-1B GigabitEthernet0/1&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v7" target="l1-v8">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e41" label="" tooltip="UserAcc-1A GigabitEthernet0/2  &lt;-&gt;  UserAcc-1B GigabitEthernet0/2&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v7" target="l1-v8">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e44" label="" tooltip="UserAcc-2A GigabitEthernet0/1  &lt;-&gt;  UserAcc-2B GigabitEthernet0/1&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v9" target="l1-v10">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-e47" label="" tooltip="UserAcc-2A GigabitEthernet0/2  &lt;-&gt;  UserAcc-2B GigabitEthernet0/2&#10;found by: spreadsheet&#10;from Scenario-2.1.virl">
+          <mxCell style="endArrow=none;html=1;rounded=0;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1" source="l1-v9" target="l1-v10">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="l1-g50" value="" style="endArrow=none;html=1;strokeColor=#005073;strokeWidth=2;" edge="1" parent="l1-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="1080" as="sourcePoint" />
+            <mxPoint x="80" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l1-g52" value="" style="endArrow=none;html=1;strokeColor=#C0392B;strokeWidth=2;dashed=1;" edge="1" parent="l1-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="1104" as="sourcePoint" />
+            <mxPoint x="80" y="1104" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l1-g54" value="" style="endArrow=none;html=1;strokeColor=#8E44AD;strokeWidth=2;dashed=1;dashPattern=8 4;" edge="1" parent="l1-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="1128" as="sourcePoint" />
+            <mxPoint x="80" y="1128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l1-g56" value="" style="endArrow=none;html=1;strokeColor=#1E8449;strokeWidth=2;" edge="1" parent="l1-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="1152" as="sourcePoint" />
+            <mxPoint x="80" y="1152" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l1-l12" value="Gi0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e11">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l13" value="Gi0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e11">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l15" value="Gi0/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e14">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l16" value="Gi0/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e14">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l18" value="Gi0/3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e17">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l19" value="Gi0/3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e17">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l21" value="Gi1/0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e20">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l22" value="Gi0/3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e20">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l24" value="Gi1/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e23">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l25" value="eth1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e23">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l27" value="Gi0/3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e26">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l28" value="Gi0/3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e26">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l30" value="Gi1/0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e29">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l31" value="Gi0/3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e29">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l33" value="eth1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e32">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l34" value="Gi1/0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e32">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l36" value="eth1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e35">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l37" value="Gi1/0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e35">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l39" value="Gi0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e38">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l40" value="Gi0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e38">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l42" value="Gi0/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e41">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l43" value="Gi0/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e41">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l45" value="Gi0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e44">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l46" value="Gi0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e44">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l48" value="Gi0/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e47">
+          <mxGeometry x="-0.6" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-l49" value="Gi0/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=10;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="l1-e47">
+          <mxGeometry x="0.6" relative="1" as="geometry" />
+        </mxCell>
+        <object id="l1-v2" label="Core-1A" tooltip="Core-1A&#10;site: -&#10;role: core (guessed from the name (word &quot;core&quot;))&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=l3_switch;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="390" y="580" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v3" label="Core-1B" tooltip="Core-1B&#10;site: -&#10;role: core (guessed from the name (word &quot;core&quot;))&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=l3_switch;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="580" y="580" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v4" label="Host-A" tooltip="Host-A&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="390" y="900" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v5" label="Host-B" tooltip="Host-B&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="580" y="900" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v6" label="MGMT-SRV" tooltip="MGMT-SRV&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="105" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v7" label="UserAcc-1A" tooltip="UserAcc-1A&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="295" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v8" label="UserAcc-1B" tooltip="UserAcc-1B&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="485" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v9" label="UserAcc-2A" tooltip="UserAcc-2A&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="675" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l1-v10" label="UserAcc-2B" tooltip="UserAcc-2B&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l1-1">
+            <mxGeometry x="865" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="l1-v51" value="Neighbor link (CDP / LLDP)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="l1-1">
+          <mxGeometry x="88" y="1070" width="420" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-v53" value="Subnet link (shared /30 or /31, no CDP/LLDP)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="l1-1">
+          <mxGeometry x="88" y="1094" width="420" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-v55" value="Tunnel (shared tunnel subnet)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="l1-1">
+          <mxGeometry x="88" y="1118" width="420" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="l1-v57" value="From your spreadsheet" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="l1-1">
+          <mxGeometry x="88" y="1142" width="420" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="l3" name="Scenario-2 (2.1/2.2/2.3): Subnets (L3)">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" page="1" pageWidth="1654" pageHeight="1169">
+      <root>
+        <mxCell id="l3-0" />
+        <mxCell id="l3-1" parent="l3-0" />
+        <mxCell id="l3-v1" value="not in inventory" style="rounded=1;dashed=1;fillColor=none;strokeColor=#999999;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;html=1;" vertex="1" parent="l3-1">
+          <mxGeometry x="30" y="540" width="970" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="l3-g11" value="" style="endArrow=none;html=1;strokeColor=#5D6D7E;" edge="1" parent="l3-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="1240" as="sourcePoint" />
+            <mxPoint x="80" y="1240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3-g13" value="" style="endArrow=none;html=1;strokeColor=none;" edge="1" parent="l3-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="1264" as="sourcePoint" />
+            <mxPoint x="80" y="1264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="l3-v2" label="Core-1A" tooltip="Core-1A&#10;site: -&#10;role: core (guessed from the name (word &quot;core&quot;))&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=l3_switch;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="390" y="580" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v3" label="Core-1B" tooltip="Core-1B&#10;site: -&#10;role: core (guessed from the name (word &quot;core&quot;))&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=l3_switch;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="580" y="580" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v4" label="Host-A" tooltip="Host-A&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="390" y="900" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v5" label="Host-B" tooltip="Host-B&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="580" y="900" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v6" label="MGMT-SRV" tooltip="MGMT-SRV&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="105" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v7" label="UserAcc-1A" tooltip="UserAcc-1A&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="295" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v8" label="UserAcc-1B" tooltip="UserAcc-1B&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="485" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v9" label="UserAcc-2A" tooltip="UserAcc-2A&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="675" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="l3-v10" label="UserAcc-2B" tooltip="UserAcc-2B&#10;site: -&#10;role: not set&#10;not in the inventory: seen only as a neighbor or in your spreadsheet">
+          <mxCell style="shape=mxgraph.cisco19.rect;prIcon=router;verticalLabelPosition=bottom;verticalAlign=top;html=1;aspect=fixed;align=center;labelBackgroundColor=#FFFFFF;fontStyle=1;fontSize=11;fillColor=#EEEEEE;strokeColor=#999999;dashed=1;" vertex="1" parent="l3-1">
+            <mxGeometry x="865" y="740" width="60" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="l3-v12" value="Interface in a subnet (label: interface and host address)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="l3-1">
+          <mxGeometry x="88" y="1230" width="420" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="l3-v14" value="Static routes are not drawn: each device&amp;#x27;s hover gives their count" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="l3-1">
+          <mxGeometry x="88" y="1254" width="420" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

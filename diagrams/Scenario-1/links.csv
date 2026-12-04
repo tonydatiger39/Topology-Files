@@ -1,0 +1,4 @@
+device_a,port_a,port_b,device_b,found_by,description
+Core-1,Gi0/1,Gi0/1,UserAcc-1,spreadsheet,from Scenario-1.virl
+Core-1,Gi0/2,Gi0/1,UserAcc-2,spreadsheet,from Scenario-1.virl
+MGMT-RTR,Gi0/1,Gi0/2,UserAcc-1,spreadsheet,from Scenario-1.virl

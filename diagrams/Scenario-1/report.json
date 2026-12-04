@@ -1,0 +1,84 @@
+{
+ "repo": null,
+ "network": null,
+ "generated": "2026-12-04T02:18:12+00:00",
+ "devices": 4,
+ "links": 3,
+ "links_by_kind": {
+  "spreadsheet": 3
+ },
+ "spreadsheet_rows": 3,
+ "spreadsheets": [
+  {
+   "file": "/tmp/claude-0/s/732722816179/scratchpad/links/Scenario-1.csv",
+   "header": true,
+   "columns": {
+    "a": "device_a",
+    "a_intf": "port_a",
+    "b": "device_b",
+    "b_intf": "port_b",
+    "description": "description"
+   },
+   "ignored": []
+  }
+ ],
+ "pages": [
+  "Scenario-1: Physical (L1)",
+  "Scenario-1: Subnets (L3)"
+ ],
+ "subnet_links": [],
+ "port_channels": [],
+ "roles": {
+  "Core-1": {
+   "role": "core",
+   "source": "guessed from the name (word \"core\")"
+  },
+  "MGMT-RTR": {
+   "role": "edge",
+   "source": "guessed from the name (word \"rtr\")"
+  },
+  "UserAcc-1": {
+   "role": null,
+   "source": null
+  },
+  "UserAcc-2": {
+   "role": null,
+   "source": null
+  }
+ },
+ "roles_to_confirm": [],
+ "roles_missing": [
+  "UserAcc-1",
+  "UserAcc-2"
+ ],
+ "unlinked_devices": [],
+ "unknown_neighbors": [],
+ "spanning_tree": {
+  "mode": {},
+  "roots": {},
+  "blocked_ports": [],
+  "not_read": []
+ },
+ "routing": {
+  "adjacencies": [],
+  "not_up": [],
+  "unplaced": [],
+  "static_routes": "not drawn; each device's hover on the pages gives its count"
+ },
+ "coverage_gaps": [],
+ "files": {
+  "drawio": "diagrams/Scenario-1/network-diagram.drawio",
+  "report": "diagrams/Scenario-1/report.md",
+  "json": "diagrams/Scenario-1/report.json",
+  "links_csv": "diagrams/Scenario-1/links.csv",
+  "preview": "diagrams/Scenario-1/network-diagram-preview.svg"
+ },
+ "exports": {
+  "done": false,
+  "why": "draw.io Desktop isn't installed, so no PDF or SVG copy was made. The .drawio file opens in app.diagrams.net with nothing installed."
+ },
+ "opened": {
+  "how": null,
+  "why": "not asked (no --open)"
+ }
+}

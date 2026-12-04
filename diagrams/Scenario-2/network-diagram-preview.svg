@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 1102" width="1040" height="1102" role="img">
+  <title>Scenario-2 (2.1/2.2/2.3): Physical (L1)</title>
+  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF" />
+  <text x="40" y="28" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:16px;font-weight:600" fill="#1B2631">Scenario-2 (2.1/2.2/2.3): Physical (L1), 9 devices, 13 links</text>
+  <rect x="30" y="540" width="970" height="500" rx="10" fill="none" stroke="#999999" stroke-dasharray="5 4" />
+  <text x="40" y="558" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#566573">not in inventory</text>
+  <g>
+    <title>Core-1A Gi0/1 - Core-1B Gi0/1 (spreadsheet)</title>
+    <line x1="420" y1="610" x2="610" y2="610" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1A Gi0/2 - Core-1B Gi0/2 (spreadsheet)</title>
+    <line x1="420" y1="610" x2="610" y2="610" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1A Gi0/3 - UserAcc-1A Gi0/3 (spreadsheet)</title>
+    <line x1="420" y1="610" x2="325" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1A Gi1/0 - UserAcc-2B Gi0/3 (spreadsheet)</title>
+    <line x1="420" y1="610" x2="895" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1A Gi1/1 - MGMT-SRV eth1 (spreadsheet)</title>
+    <line x1="420" y1="610" x2="135" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1B Gi0/3 - UserAcc-2A Gi0/3 (spreadsheet)</title>
+    <line x1="610" y1="610" x2="705" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1B Gi1/0 - UserAcc-1B Gi0/3 (spreadsheet)</title>
+    <line x1="610" y1="610" x2="515" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Host-A eth1 - UserAcc-1B Gi1/0 (spreadsheet)</title>
+    <line x1="420" y1="930" x2="515" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Host-B eth1 - UserAcc-2A Gi1/0 (spreadsheet)</title>
+    <line x1="610" y1="930" x2="705" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>UserAcc-1A Gi0/1 - UserAcc-1B Gi0/1 (spreadsheet)</title>
+    <line x1="325" y1="770" x2="515" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>UserAcc-1A Gi0/2 - UserAcc-1B Gi0/2 (spreadsheet)</title>
+    <line x1="325" y1="770" x2="515" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>UserAcc-2A Gi0/1 - UserAcc-2B Gi0/1 (spreadsheet)</title>
+    <line x1="705" y1="770" x2="895" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>UserAcc-2A Gi0/2 - UserAcc-2B Gi0/2 (spreadsheet)</title>
+    <line x1="705" y1="770" x2="895" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1A
+site: -
+role: core (guessed from the name (word "core"))
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="345" y="590" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="420" y="614" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">Core-1A</text>
+  </g>
+  <g>
+    <title>Core-1B
+site: -
+role: core (guessed from the name (word "core"))
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="535" y="590" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="610" y="614" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">Core-1B</text>
+  </g>
+  <g>
+    <title>Host-A
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="345" y="910" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="420" y="934" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">Host-A</text>
+  </g>
+  <g>
+    <title>Host-B
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="535" y="910" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="610" y="934" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">Host-B</text>
+  </g>
+  <g>
+    <title>MGMT-SRV
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="60" y="750" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="135" y="774" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">MGMT-SRV</text>
+  </g>
+  <g>
+    <title>UserAcc-1A
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="250" y="750" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="325" y="774" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">UserAcc-1A</text>
+  </g>
+  <g>
+    <title>UserAcc-1B
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="440" y="750" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="515" y="774" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">UserAcc-1B</text>
+  </g>
+  <g>
+    <title>UserAcc-2A
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="630" y="750" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="705" y="774" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">UserAcc-2A</text>
+  </g>
+  <g>
+    <title>UserAcc-2B
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="820" y="750" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="895" y="774" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">UserAcc-2B</text>
+  </g>
+  <line x1="40" y1="1070" x2="80" y2="1070" stroke="#1E8449" stroke-width="2" />
+  <text x="90" y="1074" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:11px">From your spreadsheet</text>
+</svg>

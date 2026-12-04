@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 942" width="470" height="942" role="img">
+  <title>Scenario-1: Physical (L1)</title>
+  <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF" />
+  <text x="40" y="28" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:16px;font-weight:600" fill="#1B2631">Scenario-1: Physical (L1), 4 devices, 3 links</text>
+  <rect x="30" y="220" width="400" height="660" rx="10" fill="none" stroke="#999999" stroke-dasharray="5 4" />
+  <text x="40" y="238" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#566573">not in inventory</text>
+  <g>
+    <title>Core-1 Gi0/1 - UserAcc-1 Gi0/1 (spreadsheet)</title>
+    <line x1="230" y1="610" x2="135" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1 Gi0/2 - UserAcc-2 Gi0/1 (spreadsheet)</title>
+    <line x1="230" y1="610" x2="325" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>MGMT-RTR Gi0/1 - UserAcc-1 Gi0/2 (spreadsheet)</title>
+    <line x1="230" y1="290" x2="135" y2="770" stroke="#1E8449" stroke-width="2" />
+  </g>
+  <g>
+    <title>Core-1
+site: -
+role: core (guessed from the name (word "core"))
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="155" y="590" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="230" y="614" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">Core-1</text>
+  </g>
+  <g>
+    <title>MGMT-RTR
+site: -
+role: edge (guessed from the name (word "rtr"))
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="155" y="270" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="230" y="294" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">MGMT-RTR</text>
+  </g>
+  <g>
+    <title>UserAcc-1
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="60" y="750" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="135" y="774" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">UserAcc-1</text>
+  </g>
+  <g>
+    <title>UserAcc-2
+site: -
+role: not set
+not in the inventory: seen only as a neighbor or in your spreadsheet</title>
+    <rect x="250" y="750" width="150" height="40" rx="6" fill="#EEEEEE" stroke="#999999" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="325" y="774" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600" text-anchor="middle">UserAcc-2</text>
+  </g>
+  <line x1="40" y1="910" x2="80" y2="910" stroke="#1E8449" stroke-width="2" />
+  <text x="90" y="914" fill="#1B2631" style="font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:11px">From your spreadsheet</text>
+</svg>
